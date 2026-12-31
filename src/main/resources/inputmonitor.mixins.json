@@ -1,0 +1,2 @@
+{ "required": true, "package": "dev.inputmonitor.mixin", "compatibilityLevel": "JAVA_21",
+  "client": ["KeyboardMixin", "MouseMixin"], "injectors": { "defaultRequire": 1 } }
